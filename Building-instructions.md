@@ -1,7 +1,16 @@
+### Prerequisites
+
+- OSX 10.9.5 (other versions may work)
+- XCode 6.1.1
+- [Command Line Tools (OSX 10.9) for XCode 6.1.1](https://developer.apple.com/download)
+
+### Starting point
+
+- [Freetype 2.5.5](http://download.savannah.gnu.org/releases/freetype/freetype-2.5.5.tar.gz)
+- Extract archive, and in Terminal: `cd freetype-2.5.5`
+
 ### OSX
 ```
-cd freetype-2.5.5
-
 ./configure CFLAGS="-arch i386" --without-zlib --without-png --without-bzip2
 make
 make clean
@@ -11,14 +20,14 @@ cp objs/.libs/libfreetype.a libfreetype-i386.a
 make
 make clean
 cp objs/.libs/libfreetype.a libfreetype-x86_64.a
+```
 
+```
 lipo -c libfreetype-i386.a libfreetype-x86_64.a -o libfreetype.a
 ```
 
 ### iOS
 ```
-cd freetype-2.5.5
-
 ./configure CFLAGS="-arch i386" --without-zlib --without-png --without-bzip2
 make clean
 make
@@ -33,6 +42,8 @@ cp objs/.libs/libfreetype.a libfreetype-armv7.a
 make clean
 make
 cp objs/.libs/libfreetype.a libfreetype-arm64.a
+```
 
+```
 lipo -c libfreetype-i386.a libfreetype-armv7.a libfreetype-arm64.a -o libfreetype.a
 ```
