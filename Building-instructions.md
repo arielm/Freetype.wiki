@@ -2,7 +2,7 @@
 
 - OSX 10.9.5 (other versions may work)
 - XCode 6.1.1
-- [Command Line Tools (OSX 10.9) for XCode 6.1.1](https://developer.apple.com/download)
+- [Command Line Tools (OSX 10.9) for XCode 6.1.1](https://developer.apple.com/downloads)
 
 ### Starting point
 
